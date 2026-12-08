@@ -27,10 +27,10 @@ if submitted:
             "Branch": branch
         }])
         
-        # 2. Check if the CSV file already exists to decide whether to write column headers
+       
         file_exists = os.path.exists(CSV_FILE)
         
-        # 3. Append the new row to the CSV file (creates the file if it doesn't exist yet)
+
         new_data.to_csv(CSV_FILE, mode="a", header=not file_exists, index=False)
 
         st.success("Registration successful!")
